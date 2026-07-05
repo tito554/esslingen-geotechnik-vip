@@ -1,0 +1,44 @@
+# Geotechnik — Esslingen
+
+> Geotechnical engineering services in Esslingen, Deutschland.
+
+## Services
+- [Anker](https://esslingen.geotechnik.vip/anker/)
+- [Atterberg Grenzen](https://esslingen.geotechnik.vip/atterberg-grenzen/)
+- [Aushub](https://esslingen.geotechnik.vip/aushub/)
+- [Bodenplatten](https://esslingen.geotechnik.vip/bodenplatten/)
+- [Bodenverbesserung](https://esslingen.geotechnik.vip/bodenverbesserung/)
+- [Boschungsstabilitat](https://esslingen.geotechnik.vip/boschungsstabilitat/)
+- [Cbr Strasse](https://esslingen.geotechnik.vip/cbr-strasse/)
+- [Cpt Versuch](https://esslingen.geotechnik.vip/cpt-versuch/)
+- [Erdbebenisolierung](https://esslingen.geotechnik.vip/erdbebenisolierung/)
+- [Fundamente](https://esslingen.geotechnik.vip/fundamente/)
+- [Geophysik](https://esslingen.geotechnik.vip/geophysik/)
+- [Grundungen](https://esslingen.geotechnik.vip/grundungen/)
+- [Hange](https://esslingen.geotechnik.vip/hange/)
+- [In Situ Durchlassigkeit](https://esslingen.geotechnik.vip/in-situ-durchlassigkeit/)
+- [Injektionen](https://esslingen.geotechnik.vip/injektionen/)
+- [Labor](https://esslingen.geotechnik.vip/labor/)
+- [Labor In Situ](https://esslingen.geotechnik.vip/labor-in-situ/)
+- [Pfahle](https://esslingen.geotechnik.vip/pfahle/)
+- [Plattendruckversuch](https://esslingen.geotechnik.vip/plattendruckversuch/)
+- [Ruttelverdichtung](https://esslingen.geotechnik.vip/ruttelverdichtung/)
+- [Sandkegel Dichte](https://esslingen.geotechnik.vip/sandkegel-dichte/)
+- [Schottersaulen](https://esslingen.geotechnik.vip/schottersaulen/)
+- [Schurfgruben](https://esslingen.geotechnik.vip/schurfgruben/)
+- [Seismik](https://esslingen.geotechnik.vip/seismik/)
+- [Seismische Refraktion](https://esslingen.geotechnik.vip/seismische-refraktion/)
+- [Spt Bohrung](https://esslingen.geotechnik.vip/spt-bohrung/)
+- [Starrer Belag](https://esslingen.geotechnik.vip/starrer-belag/)
+- [Strassenbau](https://esslingen.geotechnik.vip/strassenbau/)
+- [Untersuchung](https://esslingen.geotechnik.vip/untersuchung/)
+- [Verflussigung](https://esslingen.geotechnik.vip/verflussigung/)
+- [Weichbodentunnel](https://esslingen.geotechnik.vip/weichbodentunnel/)
+- [Widerstand](https://esslingen.geotechnik.vip/widerstand/)
+
+## Contact
+- Website: https://esslingen.geotechnik.vip/
+
+## About
+This site provides geotechnical engineering services in Esslingen, Deutschland.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
